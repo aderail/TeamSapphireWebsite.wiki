@@ -1,1 +1,7 @@
-Welcome to the TeamSapphireWebsite wiki!
+**Author(s):** Thomas Pham
+
+# SleepSync User Manual
+
+SleepSync is a free, web-based sleep optimization application designed for users with screen-intensive lifestyles, including college students, gamers, coders, and shift workers. The application provides tools for bedtime calculation, sleep quality scoring, sleep debt tracking, wind-down notifications, and smart alarms, all without paywalls or advertisements.
+
+This manual provides guidance on navigating and using SleepSync's core features.
