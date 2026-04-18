@@ -1,1 +1,1 @@
-**(Author: Riley)**
+**Author(s):** Riley Peters
