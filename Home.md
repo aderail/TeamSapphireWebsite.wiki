@@ -12,4 +12,7 @@ This manual provides guidance on navigating and using SleepSync's core features.
 - [[Glossary & Definitions]]
 - [[References]]
 - [[Dashboard]]
+- [[Account Creation]]
+- [[Login and Authentication]]
+- [[Sleep Debt]]
 - placeholder for Process, Interface, and Task Pages
