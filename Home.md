@@ -17,4 +17,3 @@ This manual provides guidance on navigating and using SleepSync's core features.
 - [[Settings and Profile]]
 - [[Sleep Debt]]
 - [[Smart Alarm]]
-- placeholder for Process, Interface, and Task Pages
