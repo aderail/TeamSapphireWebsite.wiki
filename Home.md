@@ -11,4 +11,5 @@ This manual provides guidance on navigating and using SleepSync's core features.
 
 - [[Glossary & Definitions]]
 - [[References]]
+- [[Dashboard]]
 - placeholder for Process, Interface, and Task Pages
