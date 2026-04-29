@@ -1,5 +1,7 @@
 **Authors:** Adelena D. Bogdon\
+\
 References\
+\
 NIH. Sleep Deprivation And Deficiency. National Heart, Lung, and Blood Institute. March 24, 2022. [NIH Sleep Deprivation Page](https://www.nhlbi.nih.gov/health/sleep-deprivation)\
 CDC. Sleep Facts and Stats. Centers For Disease Control and Prevention. May 15, 2024. [CDC Sleep Facts](https://www.cdc.gov/sleep/data-research/facts-stats/index.html)\
 NIH. How Much Sleep Is Enough. National Heart, Lung, and Blood Institute. March 24, 2022. [NIH Sleep Guidelines](https://www.nhlbi.nih.gov/health/sleep-deprivation/how-much-sleep)\
