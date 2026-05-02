@@ -15,5 +15,4 @@ This manual provides guidance on navigating and using SleepSync's core features.
 - [[Account Creation]]
 - [[Login and Authentication]]
 - [[Settings and Profile]]
-- [[Sleep Debt]]
 - [[Smart Alarm]]
