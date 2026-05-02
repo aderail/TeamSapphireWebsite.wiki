@@ -1,4 +1,13 @@
-# Login
-To log in, select the SleepSync app on your android phone, then, using your username and password, fill out the fields, then tap log in. This directs you to the home page, where you will be able to access all of your information, create alarms, and more.
+**Author(s):** Grant Adams, Riley Peters
 
-**Author(s):** Grant Adams
+# Overview
+The Login page allows users to access their SleepSync account by using their username and password. This page is the first screen users view when opening the SleepSync app. From here users can either login using an existing an account or they can create a new account. 
+
+# Features
+The Login page includes the following user facing features:
+* Username input
+* Password input
+* Login button
+* Create Account button
+
+# User View
