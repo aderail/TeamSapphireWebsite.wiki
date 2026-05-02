@@ -22,13 +22,13 @@ The Smart Alarm matters because waking up on time is a major part of building a 
 
 
 # User View
-<img width="608" height="1080" alt="image" src="https://github.com/user-attachments/assets/83832429-ad7a-48a1-a150-abee3b0930c3" />
-<img width="608" height="1080" alt="image" src="https://github.com/user-attachments/assets/3f57376f-3ae5-42cb-9d76-c649b08893bd" />
-<img width="608" height="1080" alt="image" src="https://github.com/user-attachments/assets/22ea6b2a-22ab-410e-9ce1-1240d284b087" />
-<img width="608" height="1080" alt="image" src="https://github.com/user-attachments/assets/1274697d-659c-4146-83ef-682dd35d3a60" />
-<img width="608" height="1080" alt="image" src="https://github.com/user-attachments/assets/119a2a4f-f462-46d7-9d7a-08334e7256e2" />
-<img width="608" height="1080" alt="image" src="https://github.com/user-attachments/assets/0836a15f-6d8f-452f-955a-26df9746d32b" />
-<img width="608" height="1080" alt="image" src="https://github.com/user-attachments/assets/00ec209f-e39b-41fc-8b99-f0195c9df276" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/83832429-ad7a-48a1-a150-abee3b0930c3" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/3f57376f-3ae5-42cb-9d76-c649b08893bd" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/22ea6b2a-22ab-410e-9ce1-1240d284b087" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/1274697d-659c-4146-83ef-682dd35d3a60" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/119a2a4f-f462-46d7-9d7a-08334e7256e2" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/0836a15f-6d8f-452f-955a-26df9746d32b" />
+
 
 
 
