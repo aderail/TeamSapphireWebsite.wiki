@@ -13,4 +13,6 @@ The Dashboard page includes the follow user facing features:
 * Bottom navigation bar 
 
 # User View
-<img width="520" height="1080" alt="image" src="https://github.com/user-attachments/assets/039d1661-629d-4a4f-8b0c-1a2ac04b0c4b" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/8d8e7aea-d32d-4ad3-add4-9b7026574794" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/c6ba6e0d-30b9-4250-baf8-3f9a087da2a0" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/12d04217-5910-440e-9207-226e8f3056c9" />
