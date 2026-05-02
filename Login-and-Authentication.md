@@ -11,3 +11,4 @@ The Login page includes the following user facing features:
 * Create Account button
 
 # User View
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/dea32b9f-3161-4196-81ef-635736b1d884" />
