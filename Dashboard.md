@@ -16,3 +16,12 @@ The Dashboard page includes the following user facing features:
 <img width="250" alt="Dashboard overview screenshot" src="https://github.com/user-attachments/assets/8d8e7aea-d32d-4ad3-add4-9b7026574794" />
 <img width="250" alt="Saved sleep calculations screenshot" src="https://github.com/user-attachments/assets/c6ba6e0d-30b9-4250-baf8-3f9a087da2a0" />
 <img width="250" alt="Tracked sleep logs screenshot" src="https://github.com/user-attachments/assets/12d04217-5910-440e-9207-226e8f3056c9" />
+
+# How to Use the Dashboard
+1. After having logged in, the user is taken to the Dashboard page.
+2. The user can view their recommended bedtime and wake up time if they have inputted it inside the Sleep Overview section.
+3. The user can scroll down to view any previously saved sleep calculations.
+4. The user can continue scrolling to view any saved tracked sleep logs.
+5. The users can use the bottom navigation bar to add any sleep calculations or sleep logs. 
+6. The user can select the logout button in the top right to exit their account.
+7. The user can select their name in the top left to access their account profile. 
