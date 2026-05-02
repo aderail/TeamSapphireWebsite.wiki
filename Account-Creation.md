@@ -1,5 +1,12 @@
+**Author(s):** Grant Adams
 # Overview
 SleepSync's account creation is easy and intuitive. To create or modify an account, SleepSync aims to make the process as user friendly and flexible as possible.
+
+# Features
+* Account creation button
+* Fields for relevant information
+* Optional fields for personal information
+* Settings page to modify any information at any time
 
 # Creating an account
 1. Open the SleepSync app.
@@ -23,5 +30,3 @@ Note: If you are uncomfortable with submitting any specific information, simply 
 ## User View
 <img width="250" alt="SleepSyncSettingsPage1" src="https://github.com/user-attachments/assets/b27a840a-3391-44a9-bf3b-1da30e5f913b" />
 <img width="250" alt="SleepSyncSettingsPage2" src="https://github.com/user-attachments/assets/c46eb48d-4c69-4005-aa3b-d3bfc5f544d6" />
-
-**Author(s):** Grant Adams
