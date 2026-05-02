@@ -18,7 +18,7 @@ The Sleep Overview page shows the user’s recommended bedtime and recommended w
 
 In the example shown, SleepSync recommends a bedtime of 8:30 PM and a wake-up time of 5:00 AM.
 
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/3527cbd9-488e-44a2-916f-00660a2ec537" />
+<img width="250" height="1280" alt="image" src="https://github.com/user-attachments/assets/3527cbd9-488e-44a2-916f-00660a2ec537" />
 
 Sleep Calculator Options
 
@@ -28,8 +28,7 @@ The first option is I know my wake up time. This option is used when the user al
 
 The second option is I know my bedtime. This option is used when the user already knows what time they plan to go to sleep. SleepSync can then help recommend a wake-up time.
 
-Screenshot:
-[Insert screenshot of Sleep Calculator pop-up with wake-up time and bedtime options]
+<img width="250" height="1280" alt="image" src="https://github.com/user-attachments/assets/3c6517d3-e7d4-4879-9f5b-5f39111af3b3" />
 
 Setting a Bedtime or Wake-Up Time
 
@@ -47,14 +46,10 @@ One-time only
 Repeat daily
 Repeat weekly
 
-Screenshot:
-[Insert screenshot of Repeat pop-up showing one-time, daily, and weekly options]
+<img width="250" height="1280" alt="image" src="https://github.com/user-attachments/assets/35fc6599-969c-4172-802a-0e8730cedae0" />
 
 Saved Sleep Calculations
 
 The Saved Sleep Calculations section allows users to view previous sleep schedules. Each saved item shows the date, bedtime, wake-up time, target sleep amount, and whether the schedule is one-time or repeated.
 
 This helps users keep track of their planned sleep routines and compare different nights.
-
-Screenshot:
-[Insert screenshot of Saved Sleep Calculations section]
