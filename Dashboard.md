@@ -25,3 +25,19 @@ The Dashboard page includes the following user facing features:
 5. The users can use the bottom navigation bar to add any sleep calculations or sleep logs. 
 6. The user can select the logout button in the top right to exit their account.
 7. The user can select their name in the top left to access their account profile. 
+
+# Dashboard Sections
+## Sleep Overview
+The Sleep Overview section shows the user's recommended bedtime or wake up time based on user input. 
+
+## Saved Sleep Calculations 
+The Saved Sleep Calculations section shows sleep schedules the user has previously inputted. 
+
+## Tracked Sleep Logs
+The Tracked Sleep Logs section shows previously recorded sleep sessions. 
+
+## Logout
+The logout button section allows users to logout.
+
+## User Profile 
+The user profile section (which is the users first and last name) allows users to access their profile. 
