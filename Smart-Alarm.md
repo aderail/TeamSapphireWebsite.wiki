@@ -14,11 +14,14 @@ The Smart Alarm matters because waking up on time is a major part of building a 
 
 
 # Features
-*
-*
-*
+* Page to set alarm date
+* Page to set wakeup time
+* 
 
 # How To Set The Smart Alarm
+1. Open the SleepSync app.
+2. 
+
 
 
 # User View
@@ -28,6 +31,7 @@ The Smart Alarm matters because waking up on time is a major part of building a 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/1274697d-659c-4146-83ef-682dd35d3a60" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/119a2a4f-f462-46d7-9d7a-08334e7256e2" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/0836a15f-6d8f-452f-955a-26df9746d32b" />
+<img width="250" alt="image" src="https://github.com/user-attachments/assets/420088d6-476d-4b55-acac-841f75fdc3e0" />
 
 
 
