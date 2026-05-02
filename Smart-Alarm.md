@@ -22,9 +22,10 @@ The Smart Alarm includes the following user features:
 # How To Set The Smart Alarm
 1. Open the SleepSync app.
 2. Select the clock icon on the quick access menu at the bottom
-3. Input alarm frequency (one-time, daily, or weekly)
-4. Input your desired alarm date
-5. Input desired wakeup time
+3. Input your desired alarm date
+4. Input the desired wakeup alarm hour
+5. Input the desired wakeup alarm minutes
+6. Input alarm frequency (one-time, daily, or weekly)
 
 
 
