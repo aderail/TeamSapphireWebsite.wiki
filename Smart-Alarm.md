@@ -14,13 +14,17 @@ The Smart Alarm matters because waking up on time is a major part of building a 
 
 
 # Features
-* Page to set alarm date
-* Page to set wakeup time
+The Smart Alarm includes the following user features:
+* Pick an alarm date
+* Set a wake-up time
 * 
 
 # How To Set The Smart Alarm
 1. Open the SleepSync app.
-2. 
+2. Select the clock icon on the quick access menu at the bottom
+3. Input alarm frequency (one-time, daily, or weekly)
+4. Input your desired alarm date
+5. Input desired wakeup time
 
 
 
