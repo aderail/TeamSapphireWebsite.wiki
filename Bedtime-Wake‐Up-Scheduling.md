@@ -15,7 +15,7 @@ The Bedtime and Wake-Up Scheduling page includes the following user facing featu
 * Saved sleep calculations
 
 # User View
-<img width="450" height="1280" alt="image" src="https://github.com/user-attachments/assets/3527cbd9-488e-44a2-916f-00660a2ec537" />
+<img width="550" height="1280" alt="image" src="https://github.com/user-attachments/assets/3527cbd9-488e-44a2-916f-00660a2ec537" />
 
 # Sleep Overview Page
 The Sleep Overview page shows the user’s recommended bedtime and recommended wake-up time. It also displays the selected date and gives the user the option to tap for more target sleep details.
@@ -28,7 +28,7 @@ The Sleep Calculator helps users create a sleep schedule based on the informatio
 * **I know my wake up time:** This option is used when the user already knows what time they need to wake up. SleepSync can then help recommend a bedtime.
 * **I know my bedtime:** This option is used when the user already knows what time they plan to go to sleep. SleepSync can then help recommend a wake-up time.
 
-<img width="450" height="1280" alt="image" src="https://github.com/user-attachments/assets/3c6517d3-e7d4-4879-9f5b-5f39111af3b3" />
+<img width="550" height="1280" alt="image" src="https://github.com/user-attachments/assets/3c6517d3-e7d4-4879-9f5b-5f39111af3b3" />
 
 # How to Set a Bedtime or Wake-Up Time
 1. Open the SleepSync app.
@@ -48,7 +48,7 @@ The repeat options include:
 * Repeat daily
 * Repeat weekly
 
-<img width="450" height="1280" alt="image" src="https://github.com/user-attachments/assets/35fc6599-969c-4172-802a-0e8730cedae0" />
+<img width="550" height="1280" alt="image" src="https://github.com/user-attachments/assets/35fc6599-969c-4172-802a-0e8730cedae0" />
 
 # Saved Sleep Calculations
 The Saved Sleep Calculations section allows users to view previous sleep schedules. Each saved item shows the date, bedtime, wake-up time, target sleep amount, and whether the schedule is one-time or repeated.
