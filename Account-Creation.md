@@ -1,3 +1,6 @@
+# Overview
+SleepSync's account creation is easy and intuitive. To create or modify an account, SleepSync aims to make the process as user friendly and flexible as possible.
+
 # Creating an account
 1. Open the SleepSync app.
 2. select the option "Create Account"
