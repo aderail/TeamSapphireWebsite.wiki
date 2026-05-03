@@ -18,6 +18,7 @@ The Smart Alarm includes the following user features:
 * Pick an alarm date
 * Set the hours and minutes for the wake-up alarm
 * Set alarm frequency (one-time, daily, or weekly)
+* 
 
 
 # How To Set The Smart Alarm
