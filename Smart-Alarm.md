@@ -39,7 +39,7 @@ The Smart Alarm includes the following user features:
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/29540431-5612-482c-8792-6253da2f8101" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/119a2a4f-f462-46d7-9d7a-08334e7256e2" />
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/0836a15f-6d8f-452f-955a-26df9746d32b" />
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/420088d6-476d-4b55-acac-841f75fdc3e0" />
+
 
 
 
