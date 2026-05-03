@@ -16,7 +16,7 @@ The Settings and Profiles include the following user features:
 * Change username
 
 # How to Use the Settings and Profiles page
-## Change Data
+### Change Data
 > 1. Log in to the SleepSync app
 > 2. Click on your name displayed in the top left
 > 3. Click the information you wish to change
